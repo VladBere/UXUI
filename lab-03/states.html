@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Squadly — Empty / Error states (ПР3)</title>
+<style>
+  :root { --violet:#6D28D9; --cyan:#22D3EE; --ink:#1E1B2E; --mist:#F5F3FF; --muted:#5B5675; --border:#E4E0F5; --red:#DC2626; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:32px; background:#ECE9F7; font-family:"Montserrat","Inter",Arial,sans-serif; color:var(--ink); }
+  .row { display:flex; gap:32px; }
+  figure { margin:0; }
+  figcaption { text-align:center; margin-top:12px; font-weight:700; font-size:15px; }
+  figcaption small { display:block; font-weight:500; color:var(--muted); font-size:12px; margin-top:2px; }
+  .phone { width:300px; height:620px; border-radius:36px; background:#fff; border:8px solid var(--ink); position:relative; overflow:hidden; display:flex; flex-direction:column; }
+  .status { height:28px; display:flex; justify-content:space-between; align-items:center; padding:0 18px; font-size:11px; font-weight:700; }
+  .appbar { padding:10px 16px; font-weight:800; font-size:18px; display:flex; align-items:center; gap:8px; }
+  .chips { display:flex; gap:6px; padding:0 16px 10px; flex-wrap:wrap; }
+  .chip { font-size:11px; font-weight:700; padding:4px 9px; border-radius:999px; background:var(--mist); color:var(--violet); border:1px solid #DDD6FE; }
+  .content { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:0 26px; gap:10px; }
+  .ill { width:120px; height:120px; }
+  h3 { margin:0; font-size:17px; }
+  p { margin:0; color:var(--muted); font-size:13px; line-height:1.45; }
+  .btn { display:block; width:100%; padding:12px; border-radius:12px; font-weight:800; font-size:14px; border:0; }
+  .btn--p { background:var(--violet); color:#fff; } .btn--g { background:#fff; color:var(--violet); border:1.5px solid #DDD6FE; }
+  .tabbar { height:58px; border-top:1px solid var(--border); display:flex; justify-content:space-around; align-items:center; font-size:10px; color:var(--muted); font-weight:600; }
+  .tabbar span { display:flex; flex-direction:column; align-items:center; gap:3px; }
+  .tabbar i { width:20px; height:20px; border-radius:6px; background:#DDD6FE; display:block; }
+  .tabbar .on { color:var(--violet); } .tabbar .on i { background:var(--violet); }
+  .banner { margin:0 12px; border-radius:12px; padding:10px 12px; font-size:12px; font-weight:600; display:flex; gap:8px; align-items:flex-start; text-align:left; }
+  .banner--err { background:#FDE8E8; color:#991B1B; border:1px solid #FCA5A5; }
+  .banner--off { background:var(--ink); color:#fff; }
+  .list { padding:8px 12px; display:flex; flex-direction:column; gap:8px; }
+  .lobby { border:1px solid var(--border); border-radius:12px; padding:10px 12px; text-align:left; }
+  .lobby b { font-size:13px; } .lobby small { display:block; color:var(--muted); font-size:11px; margin-top:2px; }
+  .lobby--full { opacity:.55; border-color:#FCA5A5; }
+  .tag { font-size:10px; font-weight:800; padding:2px 7px; border-radius:999px; background:var(--ink); color:var(--cyan); margin-right:6px; }
+  .field { margin:0 16px; text-align:left; }
+  .field label { font-size:12px; font-weight:700; }
+  .field .input { margin-top:4px; border:1.5px solid var(--red); border-radius:10px; padding:10px; font-size:13px; }
+  .field .hint { color:var(--red); font-size:11px; margin-top:4px; font-weight:600; }
+  .field .ok { border-color:var(--border); }
+  .sub { padding:6px 16px 0; font-size:12px; font-weight:700; color:var(--muted); text-align:left; }
+</style>
+</head>
+<body>
+<div class="row" id="states">
+
+  <!-- 1. Empty: немає результатів пошуку -->
+  <figure>
+    <div class="phone">
+      <div class="status"><span>21:34</span><span>●●● 5G</span></div>
+      <div class="appbar">Пошук</div>
+      <div class="chips"><span class="chip">CS2 ✕</span><span class="chip">Global Elite ✕</span><span class="chip">укр ✕</span><span class="chip">голос ✕</span></div>
+      <div class="content">
+        <svg class="ill" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#F5F3FF"/><circle cx="52" cy="52" r="24" fill="none" stroke="#6D28D9" stroke-width="8"/><path d="M70 70 L92 92" stroke="#6D28D9" stroke-width="10" stroke-linecap="round"/><circle cx="52" cy="52" r="6" fill="#22D3EE"/></svg>
+        <h3>Зараз немає лобі за цими фільтрами</h3>
+        <p>Гравців Global Elite з українським голосовим чатом онлайн поки немає. Спробуй створити своє лобі — ми повідомимо, коли хтось приєднається.</p>
+        <button class="btn btn--p">Створити лобі</button>
+        <button class="btn btn--g">Прибрати фільтр «ранг»</button>
+      </div>
+      <div class="tabbar"><span class="on"><i></i>Пошук</span><span><i></i>Сесії</span><span><i></i>Загони</span><span><i></i>Чати</span><span><i></i>Профіль</span></div>
+    </div>
+    <figcaption>Empty state<small>немає результатів пошуку (UF1)</small></figcaption>
+  </figure>
+
+  <!-- 2. Empty: перший запуск, загонів ще немає -->
+  <figure>
+    <div class="phone">
+      <div class="status"><span>21:34</span><span>●●● 5G</span></div>
+      <div class="appbar">Мої загони</div>
+      <div class="content">
+        <svg class="ill" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#F5F3FF"/><circle cx="40" cy="56" r="11" fill="#DDD6FE"/><circle cx="80" cy="56" r="11" fill="#DDD6FE"/><circle cx="60" cy="48" r="13" fill="#6D28D9"/><path d="M38 92 Q60 66 82 92Z" fill="#6D28D9"/><circle cx="88" cy="32" r="10" fill="#22D3EE"/><path d="M88 27 V37 M83 32 H93" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>У тебе ще немає загону</h3>
+        <p>Зіграй кілька ігор у лобі й постав 👍 гравцям, з якими було класно, — Squadly запропонує зберегти їх як загін.</p>
+        <button class="btn btn--p">Знайти перше лобі</button>
+      </div>
+      <div class="tabbar"><span><i></i>Пошук</span><span><i></i>Сесії</span><span class="on"><i></i>Загони</span><span><i></i>Чати</span><span><i></i>Профіль</span></div>
+    </div>
+    <figcaption>Empty state<small>перший запуск, немає даних</small></figcaption>
+  </figure>
+
+  <!-- 3. Error: лобі заповнене -->
+  <figure>
+    <div class="phone">
+      <div class="status"><span>21:35</span><span>●●● 5G</span></div>
+      <div class="appbar">Результати</div>
+      <div class="banner banner--err">⚠️<span>Лобі «Вечірній ранкед» щойно заповнилося. Ось схожі лобі з вільними місцями:</span></div>
+      <div class="list">
+        <div class="lobby lobby--full"><span class="tag">CS2</span><b>Вечірній ранкед</b><small>5 з 5 · заповнено</small></div>
+        <div class="lobby"><span class="tag">CS2</span><b>Ранкед до півночі</b><small>3 з 5 · Gold Nova · укр · голос</small></div>
+        <div class="lobby"><span class="tag">CS2</span><b>Тренуємо смоки</b><small>2 з 5 · Gold Nova+ · укр</small></div>
+        <div class="lobby"><span class="tag">CS2</span><b>Faceit 5x5</b><small>4 з 5 · Gold Nova · англ</small></div>
+      </div>
+      <div style="flex:1"></div>
+      <div class="tabbar"><span class="on"><i></i>Пошук</span><span><i></i>Сесії</span><span><i></i>Загони</span><span><i></i>Чати</span><span><i></i>Профіль</span></div>
+    </div>
+    <figcaption>Error state<small>лобі заповнене — пропозиція альтернатив (UF1)</small></figcaption>
+  </figure>
+
+  <!-- 4. Error: валідація форми + офлайн -->
+  <figure>
+    <div class="phone">
+      <div class="status"><span>21:36</span><span>✕ мережа</span></div>
+      <div class="banner banner--off">📡<span>Немає зʼєднання. Оголошення збережено як чернетку й буде надіслано, щойно мережа зʼявиться.</span></div>
+      <div class="appbar">Нове оголошення</div>
+      <div class="field"><label>Гра</label><div class="input ok">Baldur's Gate 3</div></div>
+      <div class="sub">&nbsp;</div>
+      <div class="field"><label>Дата й час</label><div class="input">28.11.2026, 18:00</div><div class="hint">Дата вже минула — обери день, починаючи з сьогодні</div></div>
+      <div class="sub">&nbsp;</div>
+      <div class="field"><label>Кількість місць</label><div class="input ok">3</div></div>
+      <div style="flex:1"></div>
+      <div style="padding:12px 16px"><button class="btn btn--p" style="opacity:.45">Опублікувати</button></div>
+      <div class="tabbar"><span class="on"><i></i>Пошук</span><span><i></i>Сесії</span><span><i></i>Загони</span><span><i></i>Чати</span><span><i></i>Профіль</span></div>
+    </div>
+    <figcaption>Error state<small>помилка введення + відсутність мережі (UF2)</small></figcaption>
+  </figure>
+
+</div>
+</body>
+</html>
