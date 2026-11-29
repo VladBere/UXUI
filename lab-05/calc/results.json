@@ -1,0 +1,208 @@
+{
+ "T1": {
+  "title": "Знайти лобі CS2 (Gold Nova, українська, голос, зараз) і приєднатися",
+  "before": {
+   "time": 20.77,
+   "ops": {
+    "M": 5,
+    "P": 8,
+    "B": 8,
+    "H": 2,
+    "K": 4,
+    "R": 5
+   }
+  },
+  "after": {
+   "time": 6.1,
+   "ops": {
+    "M": 2,
+    "P": 2,
+    "B": 2,
+    "R": 2
+   }
+  },
+  "after_alt": {
+   "time": 12.77,
+   "ops": {
+    "M": 3,
+    "P": 4,
+    "B": 4,
+    "H": 2,
+    "K": 4,
+    "R": 4
+   }
+  },
+  "gain_pct": 70.6,
+  "ratio": 3.4
+ },
+ "T2": {
+  "title": "Створити оголошення: Baldur's Gate 3, субота 18:00, 3 місця, 25+, спокійний темп",
+  "before": {
+   "time": 26.61,
+   "ops": {
+    "M": 3,
+    "P": 9,
+    "B": 9,
+    "R": 4,
+    "H": 2,
+    "K": 32
+   }
+  },
+  "after": {
+   "time": 16.14,
+   "ops": {
+    "M": 2,
+    "P": 9,
+    "B": 9,
+    "R": 2,
+    "H": 2,
+    "K": 3
+   }
+  },
+  "gain_pct": 39.3,
+  "ratio": 1.65
+ },
+ "fitts": [
+  {
+   "target": "Посилання «Фільтри» (було, ПР3)",
+   "D": 662,
+   "W": 20,
+   "ID": 6.07,
+   "MT": 1.325
+  },
+  {
+   "target": "Чип «Голос» (стало)",
+   "D": 188,
+   "W": 32,
+   "ID": 3.67,
+   "MT": 0.821
+  },
+  {
+   "target": "Текстове посилання «приєднатися» у списку (було)",
+   "D": 603,
+   "W": 20,
+   "ID": 5.94,
+   "MT": 1.297
+  },
+  {
+   "target": "Кнопка «Приєднатися» на картці (стало)",
+   "D": 298,
+   "W": 40,
+   "ID": 3.99,
+   "MT": 0.888
+  },
+  {
+   "target": "Кнопка «Знайти загін»",
+   "D": 564,
+   "W": 56,
+   "ID": 4.4,
+   "MT": 0.974
+  }
+ ],
+ "wcag": [
+  {
+   "element": "Filled button — текст",
+   "fg": "#FFFFFF",
+   "bg": "#6D28D9",
+   "ratio": 7.1,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Filled button — hovered (≈ +8 % білого)",
+   "fg": "#FFFFFF",
+   "bg": "#7838DD",
+   "ratio": 6.16,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Filled button — pressed (≈ +12 % білого)",
+   "fg": "#FFFFFF",
+   "bg": "#7D40DE",
+   "ratio": 5.74,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Основний текст / surface",
+   "fg": "#1E1B2E",
+   "bg": "#FDFBFF",
+   "ratio": 16.32,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Вторинний текст / surface",
+   "fg": "#4A4458",
+   "bg": "#FDFBFF",
+   "ratio": 9.04,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Вторинний текст / картка",
+   "fg": "#4A4458",
+   "bg": "#F7F3FC",
+   "ratio": 8.49,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Посилання «Усі» / surface",
+   "fg": "#6D28D9",
+   "bg": "#FDFBFF",
+   "ratio": 6.91,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Tonal button / primary-container",
+   "fg": "#2E1065",
+   "bg": "#EDE7FE",
+   "ratio": 12.67,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Chip selected / secondary-container",
+   "fg": "#0E4A57",
+   "bg": "#E0F7FB",
+   "ratio": 8.83,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Тег гри (cyan) / темна плашка",
+   "fg": "#22D3EE",
+   "bg": "#1E1B2E",
+   "ratio": 9.29,
+   "need": 4.5,
+   "ok": true
+  },
+  {
+   "element": "Межа поля (outline) / surface",
+   "fg": "#7A7489",
+   "bg": "#FDFBFF",
+   "ratio": 4.36,
+   "need": 3.0,
+   "ok": true
+  },
+  {
+   "element": "Межа картки (outline-variant) / surface",
+   "fg": "#CBC4D9",
+   "bg": "#FDFBFF",
+   "ratio": 1.64,
+   "need": null,
+   "ok": null
+  },
+  {
+   "element": "Error текст / surface",
+   "fg": "#B3261E",
+   "bg": "#FDFBFF",
+   "ratio": 6.36,
+   "need": 4.5,
+   "ok": true
+  }
+ ]
+}
