@@ -32,3 +32,5 @@ lab-04/
 ## Figma
 
 Файл «Squadly — UI/UX», сторінка «ПР4 · Wireframes»: 8 фреймів із сітками та 8 переходами прототипу (Prototype → Flow 1).
+
+**Figma:** [Squadly — UI/UX, сторінка «ПР4 · Wireframes»](https://www.figma.com/design/zsr61czWpFp2zAr4y4kvyL/Squadly-%E2%80%94-UI-UX--%D0%91%D0%B5%D1%80%D0%B5%D0%B7%D0%B0-%D0%92.--621%D0%BF-?node-id=2-364)
