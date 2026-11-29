@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></defs>
+<rect width="1240" height="520" fill="#FBFAF5"/>
+<g transform="translate(60 10) scale(0.85)" fill="none" stroke="#3b3b45" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)"><path d="M136 56 H376 A96 96 0 0 1 472 152 V296 A96 96 0 0 1 376 392 H220 L118 466 A8 8 0 0 1 106 458 L118 392 H136 A96 96 0 0 1 40 296 V152 A96 96 0 0 1 136 56 Z"/>
+<rect x="104" y="202" width="140" height="44" rx="12"/><rect x="152" y="154" width="44" height="140" rx="12"/>
+<circle cx="338" cy="186" r="30"/><circle cx="398" cy="246" r="30"/><circle cx="338" cy="306" r="30"/></g>
+<g fill="none" stroke="#3b3b45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)"><path d="M650 140 L1150 140 M650 220 L1050 220"/><path d="M640 330 L700 330" /></g>
+<text x="650" y="125" font-family="DejaVu Sans" font-size="30" fill="#555">бульбашка чату = спілкування</text>
+<text x="650" y="205" font-family="DejaVu Sans" font-size="30" fill="#555">хрестовина + 3 кнопки = гра / загін</text>
+<text x="720" y="340" font-family="DejaVu Sans" font-size="30" fill="#555">+ напис «squadly» праворуч</text>
+<text x="40" y="490" font-family="DejaVu Sans" font-size="26" fill="#777">Концепція Б — комбінований знак: бульбашка-геймпад + напис</text></svg>
