@@ -1,0 +1,35 @@
+// User Flow 2 — запланувати сесію (персони: Ірина, Тарас)
+digraph uf2 {
+  graph [fontname="Inter", bgcolor="white", nodesep=0.35, ranksep=0.35, pad=0.3, labelloc=t, fontsize=18];
+  node [fontname="Inter", fontsize=11, penwidth=1.2, margin="0.14,0.06"];
+  edge [fontname="Inter", fontsize=10, color="#6B6485", arrowsize=0.6, fontcolor="#5B5675"];
+  node [shape=box, style="rounded,filled", fillcolor="#F5F3FF", color="#A78BFA"];
+  label="User Flow 2 — «Запланувати сесію на вихідні» (Ірина, Тарас)";
+  start [shape=ellipse, label="Старт:\nхочу кооп у суботу", fillcolor="#1E1B2E", fontcolor=white, color="#1E1B2E"];
+  home [label="Екран «Пошук»"];
+  new [label="«+ Створити оголошення»", fillcolor="#6D28D9", fontcolor=white, color="#6D28D9"];
+  form [label="Форма: гра · дата й час ·\nкількість місць · опис"];
+  safety [label="Фільтри безпеки:\nвік 25+ · «спокійний темп» ·\nлише з рейтингом ≥ 4"];
+  d_valid [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Поля\nзаповнено\nкоректно?"];
+  err [label="Error state: підсвітити поле\n+ підказка (напр. «дата в минулому»)", fillcolor="#FDE8E8", color="#DC2626"];
+  pub [label="Опублікувати"];
+  resp [label="Сповіщення:\nнові відгуки"];
+  review [label="Переглянути картки гравців\n(рейтинг, відгуки, інтереси)"];
+  d_ok [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Гравець\nпідходить?"];
+  accept [label="Прийняти"];
+  decline [label="Відхилити\n(гравець отримує ввічливе\nповідомлення)"];
+  d_full [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Набрано\nвсі місця?"];
+  cal [label="Сесія в календарі\n+ нагадування за 15 хв"];
+  end [shape=ellipse, label="Фініш:\nсесію заплановано", fillcolor="#16A34A", fontcolor=white, color="#16A34A"];
+
+  start -> home -> new -> form -> safety -> d_valid;
+  d_valid -> err [label=" ні"]; err -> form [style=dashed, label=" виправити"];
+  d_valid -> pub [label=" так"];
+  pub -> resp -> review -> d_ok;
+  d_ok -> accept [label=" так"]; d_ok -> decline [label=" ні"];
+  decline -> resp [style=dashed, label=" чекати далі"];
+  accept -> d_full;
+  d_full -> resp [label=" ні", style=dashed];
+  d_full -> cal [label=" так"];
+  cal -> end;
+}
