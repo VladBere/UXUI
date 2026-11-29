@@ -1,0 +1,85 @@
+/* Squadly — палітра бренду (ПР1) */
+:root {
+  --violet: #6D28D9;      /* основний */
+  --cyan: #22D3EE;        /* акцент */
+  --ink: #1E1B2E;         /* текст (світла тема) / фон (темна тема) */
+  --mist: #F5F3FF;        /* фон (світла тема) / текст (темна тема) */
+
+  --bg: var(--mist);
+  --surface: #FFFFFF;
+  --text: var(--ink);
+  --muted: #5B5675;
+  --border: #E4E0F5;
+  --brand: var(--violet);
+  --radius: 16px;
+  font-family: "Montserrat", "Inter", "Segoe UI", Arial, sans-serif;
+}
+[data-theme="dark"] {
+  --bg: var(--ink);
+  --surface: #2A2640;
+  --text: var(--mist);
+  --muted: #B9B3D6;
+  --border: #3A3557;
+  --brand: #A78BFA;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); transition: background .3s, color .3s; }
+[data-theme="light"] .theme-dark-only, [data-theme="dark"] .theme-light-only { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---------- Заставка ---------- */
+.splash {
+  position: fixed; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 16px;
+  background: var(--bg); z-index: 10; transition: opacity .5s ease;
+}
+.splash.is-hidden { opacity: 0; pointer-events: none; }
+.splash__logo { width: 420px; height: auto; animation: pop .7s cubic-bezier(.2,1.4,.4,1) both; }
+.splash__tagline { margin: 0; color: var(--muted); font-weight: 600; animation: fadeUp .6s .5s both; }
+.splash__bar { width: 240px; height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; margin-top: 16px; }
+.splash__bar span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--violet), var(--cyan)); transition: width .1s linear; }
+.splash__version { position: absolute; bottom: 24px; margin: 0; font-size: 13px; color: var(--muted); }
+@keyframes pop { from { transform: scale(.6) rotate(-6deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes fadeUp { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Головний екран ---------- */
+.app { animation: fadeUp .5s both; }
+.topbar { display: flex; align-items: center; gap: 32px; padding: 16px 40px; background: var(--surface); border-bottom: 1px solid var(--border); }
+.topbar__logo { height: 36px; width: auto; }
+.topbar__nav { display: flex; gap: 24px; }
+.topbar__nav a { color: var(--muted); text-decoration: none; font-weight: 600; padding: 8px 0; border-bottom: 2px solid transparent; }
+.topbar__nav a.is-active { color: var(--text); border-color: var(--brand); }
+.topbar__actions { margin-left: auto; display: flex; gap: 8px; }
+
+.main { max-width: 1120px; margin: 0 auto; padding: 48px 40px; }
+.hero h1 { font-size: 40px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -.5px; }
+.hero p { color: var(--muted); font-size: 18px; margin: 0 0 24px; }
+.search { display: flex; gap: 12px; max-width: 640px; margin-bottom: 48px; }
+.search input { flex: 1; padding: 14px 16px; font: inherit; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.search input:focus { outline: 3px solid var(--cyan); outline-offset: 1px; }
+
+h2 { font-size: 22px; margin: 0 0 16px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.card h3 { margin: 0; font-size: 18px; }
+.card p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+.card .btn { align-self: flex-start; margin-top: auto; }
+.card__game { align-self: flex-start; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--ink); color: var(--cyan); }
+
+.btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 12px 20px; cursor: pointer; }
+.btn--primary { background: var(--violet); color: #FFFFFF; }
+.btn--primary:hover { background: #5B21B6; }
+.btn--ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.btn--sm { padding: 8px 14px; font-size: 14px; }
+.btn:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+
+/* ---------- Про застосунок ---------- */
+.about { width: min(440px, 92vw); border: 0; border-radius: 24px; padding: 32px; text-align: center; background: var(--surface); color: var(--text); }
+.about::backdrop { background: rgba(15, 11, 30, .6); }
+.about__icon { border-radius: 22px; }
+.about h2 { font-size: 28px; margin: 12px 0 4px; }
+.about__desc { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.about__meta { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; text-align: left; font-size: 14px; margin: 20px 0 24px; }
+.about__meta dt { color: var(--muted); }
+.about__meta dd { margin: 0; font-weight: 600; }
