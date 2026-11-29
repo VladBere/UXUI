@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <title>D2 · Результати (список) — desktop</title>
+  <rect width="1440" height="1024" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="240" height="1024" rx="0" fill="#F4F4F4"/>
+  <line x1="240" y1="0" x2="240" y2="1024" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="24" y="24" width="32" height="32" rx="8" fill="#222222"/>
+  <text x="64" y="46" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#222222" text-anchor="start">squadly</text>
+  <rect x="16" y="104" width="208" height="48" rx="8" fill="#E6E6E6"/>
+  <rect x="32" y="116" width="24" height="24" rx="6" fill="#222222"/>
+  <text x="72" y="131" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Пошук</text>
+  <rect x="32" y="172" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="187" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Сесії</text>
+  <rect x="32" y="228" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="243" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Загони</text>
+  <rect x="32" y="284" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="299" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Чати</text>
+  <rect x="32" y="340" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="355" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Профіль</text>
+  <circle cx="40" cy="976" r="16" fill="#E6E6E6"/>
+  <text x="64" y="977" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#222222" text-anchor="start">Владислав</text>
+  <text x="64" y="994" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B6B6B" text-anchor="start">мій профіль</text>
+  <text x="288" y="66" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#222222" text-anchor="start">CS2 · 24 лобі</text>
+  <rect x="288" y="104" width="258" height="600" rx="12" fill="#F4F4F4"/>
+  <text x="304" y="134" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="start">Фільтри</text>
+  <text x="304" y="170" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6B6B6B" text-anchor="start">Ранг</text>
+  <rect x="304" y="184" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="196" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Silver</text>
+  <rect x="304" y="216" width="20" height="20" rx="4" fill="#222222" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="228" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Gold Nova</text>
+  <rect x="304" y="248" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="260" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Master Guardian</text>
+  <text x="304" y="298" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6B6B6B" text-anchor="start">Мова</text>
+  <rect x="304" y="312" width="20" height="20" rx="4" fill="#222222" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="324" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Українська</text>
+  <rect x="304" y="344" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="356" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Англійська</text>
+  <text x="304" y="394" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6B6B6B" text-anchor="start">Формат</text>
+  <rect x="304" y="408" width="20" height="20" rx="4" fill="#222222" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="420" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Голос</text>
+  <rect x="304" y="440" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="452" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Лише текст</text>
+  <text x="304" y="490" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6B6B6B" text-anchor="start">Коли</text>
+  <rect x="304" y="504" width="20" height="20" rx="4" fill="#222222" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="516" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Зараз</text>
+  <rect x="304" y="536" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="548" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Сьогодні</text>
+  <rect x="304" y="568" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="336" y="580" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#222222" text-anchor="start">Вихідні</text>
+  <rect x="570" y="104" width="104" height="32" rx="16" fill="#222222"/>
+  <text x="622.0" y="122" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Gold Nova</text>
+  <rect x="682" y="104" width="112" height="32" rx="16" fill="#222222"/>
+  <text x="738.0" y="122" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Українська</text>
+  <rect x="802" y="104" width="72" height="32" rx="16" fill="#222222"/>
+  <text x="838.0" y="122" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Голос</text>
+  <rect x="882" y="104" width="72" height="32" rx="16" fill="#222222"/>
+  <text x="918.0" y="122" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Зараз</text>
+  <text x="1392" y="123" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#6B6B6B" text-anchor="end">Сортування: підходить тобі ▾</text>
+  <rect x="570" y="152" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="168" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="198" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="181" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Вечірній ранкед</text>
+  <text x="658" y="202" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Gold Nova · укр · голос · хост ★ 4.9</text>
+  <text x="658" y="222" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">2 з 5 · 96% збіг</text>
+  <rect x="1336" y="176" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="200" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="256" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="272" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="302" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="285" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Ранкед до півночі</text>
+  <text x="658" y="306" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Gold Nova · укр · голос · хост ★ 4.6</text>
+  <text x="658" y="326" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">3 з 5 · 91% збіг</text>
+  <rect x="1336" y="280" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="304" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="360" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="376" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="406" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="389" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Тренуємо смоки</text>
+  <text x="658" y="410" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Gold Nova+ · укр · хост ★ 4.8</text>
+  <text x="658" y="430" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">2 з 5 · 84% збіг</text>
+  <rect x="1336" y="384" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="408" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="464" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="480" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="510" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="493" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Faceit 5x5</text>
+  <text x="658" y="514" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Gold Nova · англ · голос</text>
+  <text x="658" y="534" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">4 з 5 · 72% збіг</text>
+  <rect x="1336" y="488" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="512" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="568" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="584" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="614" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="597" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Wingman вечір</text>
+  <text x="658" y="618" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Silver–Gold · укр</text>
+  <text x="658" y="638" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">1 з 2 · 68% збіг</text>
+  <rect x="1336" y="592" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="616" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="672" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="688" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="718" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="701" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Premier з нуля</text>
+  <text x="658" y="722" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">будь-який · укр</text>
+  <text x="658" y="742" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">3 з 5 · 60% збіг</text>
+  <rect x="1336" y="696" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="720" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="776" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="792" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="822" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="805" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Retake-сервер</text>
+  <text x="658" y="826" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">будь-який · укр · текст</text>
+  <text x="658" y="846" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">6 з 10 · 55% збіг</text>
+  <rect x="1336" y="800" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="824" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+  <rect x="570" y="880" width="822" height="88" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="586" y="896" width="56" height="56" rx="8" fill="#E6E6E6"/>
+  <text x="614" y="926" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#6B6B6B" text-anchor="middle">CS2</text>
+  <text x="658" y="909" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Тренування аіму</text>
+  <text x="658" y="930" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Gold Nova · англ</text>
+  <text x="658" y="950" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start">1 з 3 · 51% збіг</text>
+  <rect x="1336" y="904" width="40" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1356" y="928" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="middle">+</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <title>D3 · Картка лобі — desktop</title>
+  <rect width="1440" height="1024" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="240" height="1024" rx="0" fill="#F4F4F4"/>
+  <line x1="240" y1="0" x2="240" y2="1024" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="24" y="24" width="32" height="32" rx="8" fill="#222222"/>
+  <text x="64" y="46" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#222222" text-anchor="start">squadly</text>
+  <rect x="16" y="104" width="208" height="48" rx="8" fill="#E6E6E6"/>
+  <rect x="32" y="116" width="24" height="24" rx="6" fill="#222222"/>
+  <text x="72" y="131" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Пошук</text>
+  <rect x="32" y="172" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="187" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Сесії</text>
+  <rect x="32" y="228" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="243" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Загони</text>
+  <rect x="32" y="284" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="299" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Чати</text>
+  <rect x="32" y="340" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="355" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Профіль</text>
+  <circle cx="40" cy="976" r="16" fill="#E6E6E6"/>
+  <text x="64" y="977" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#222222" text-anchor="start">Владислав</text>
+  <text x="64" y="994" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B6B6B" text-anchor="start">мій профіль</text>
+  <text x="288" y="51" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#6B6B6B" text-anchor="start">← Результати</text>
+  <rect x="288" y="72" width="728" height="280" rx="12" fill="#E6E6E6" stroke="#BDBDBD" stroke-width="1"/>
+  <line x1="288" y1="72" x2="1016" y2="352" stroke="#BDBDBD" stroke-width="1"/>
+  <line x1="1016" y1="72" x2="288" y2="352" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="652.0" y="214.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6B6B6B" text-anchor="middle">банер гри</text>
+  <rect x="288" y="376" width="56" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="296" y="390" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">CS2</text>
+  <text x="288" y="434" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#222222" text-anchor="start">Вечірній ранкед</text>
+  <text x="288" y="467" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B6B6B" text-anchor="start">Хост: Олег · створено 5 хв тому</text>
+  <rect x="288" y="496" width="164" height="72" rx="8" fill="#F4F4F4"/>
+  <text x="304" y="518" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6B6B6B" text-anchor="start">Ранг</text>
+  <text x="304" y="545" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Gold Nova</text>
+  <rect x="476" y="496" width="164" height="72" rx="8" fill="#F4F4F4"/>
+  <text x="492" y="518" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6B6B6B" text-anchor="start">Мова</text>
+  <text x="492" y="545" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Українська</text>
+  <rect x="664" y="496" width="164" height="72" rx="8" fill="#F4F4F4"/>
+  <text x="680" y="518" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6B6B6B" text-anchor="start">Голос</text>
+  <text x="680" y="545" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Discord</text>
+  <rect x="852" y="496" width="164" height="72" rx="8" fill="#F4F4F4"/>
+  <text x="868" y="518" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6B6B6B" text-anchor="start">Старт</text>
+  <text x="868" y="545" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">зараз</text>
+  <text x="288" y="616" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#222222" text-anchor="start">Правила лобі</text>
+  <circle cx="294" cy="644" r="4" fill="#222222"/>
+  <text x="308" y="648" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" text-anchor="start">Граємо до 3 перемог або до 01:00</text>
+  <circle cx="294" cy="676" r="4" fill="#222222"/>
+  <text x="308" y="680" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" text-anchor="start">Без токсичності, дружня атмосфера</text>
+  <circle cx="294" cy="708" r="4" fill="#222222"/>
+  <text x="308" y="712" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" text-anchor="start">Мікрофон обовʼязковий</text>
+  <rect x="1040" y="72" width="352" height="520" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="1064" y="110" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" text-anchor="start">Учасники · 2 з 5</text>
+  <circle cx="1088" cy="160" r="24" fill="#E6E6E6"/>
+  <text x="1128" y="157" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Олег (хост)</text>
+  <text x="1128" y="178" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">★ 4.9 · 120 ігор</text>
+  <circle cx="1088" cy="232" r="24" fill="#E6E6E6"/>
+  <text x="1128" y="229" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Аня</text>
+  <text x="1128" y="250" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">★ 4.7 · 64 гри</text>
+  <rect x="1064" y="280" width="304" height="48" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="1216.0" y="306" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#9E9E9E" text-anchor="middle">вільне місце</text>
+  <rect x="1064" y="344" width="304" height="48" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="1216.0" y="370" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#9E9E9E" text-anchor="middle">вільне місце</text>
+  <rect x="1064" y="408" width="304" height="48" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="1216.0" y="434" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#9E9E9E" text-anchor="middle">вільне місце</text>
+  <rect id="cta-join" x="1064" y="504" width="304" height="56" rx="8" fill="#222222"/>
+  <text x="1216.0" y="537.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися до лобі</text>
+</svg>

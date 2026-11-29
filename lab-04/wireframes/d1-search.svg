@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <title>D1 · Пошук (головний) — desktop</title>
+  <rect width="1440" height="1024" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="240" height="1024" rx="0" fill="#F4F4F4"/>
+  <line x1="240" y1="0" x2="240" y2="1024" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="24" y="24" width="32" height="32" rx="8" fill="#222222"/>
+  <text x="64" y="46" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#222222" text-anchor="start">squadly</text>
+  <rect x="16" y="104" width="208" height="48" rx="8" fill="#E6E6E6"/>
+  <rect x="32" y="116" width="24" height="24" rx="6" fill="#222222"/>
+  <text x="72" y="131" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Пошук</text>
+  <rect x="32" y="172" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="187" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Сесії</text>
+  <rect x="32" y="228" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="243" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Загони</text>
+  <rect x="32" y="284" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="299" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Чати</text>
+  <rect x="32" y="340" width="24" height="24" rx="6" fill="#BDBDBD"/>
+  <text x="72" y="355" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#6B6B6B" text-anchor="start">Профіль</text>
+  <circle cx="40" cy="976" r="16" fill="#E6E6E6"/>
+  <text x="64" y="977" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#222222" text-anchor="start">Владислав</text>
+  <text x="64" y="994" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B6B6B" text-anchor="start">мій профіль</text>
+  <text x="288" y="66" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#222222" text-anchor="start">Знайди свій загін</text>
+  <rect x="1368" y="48" width="24" height="24" rx="4" fill="#E6E6E6" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="288" y="106" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="start"></text>
+  <rect x="288" y="120" width="822" height="56" rx="8" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="304" y="153.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#9E9E9E" text-anchor="start">Напр. CS2, Minecraft…</text>
+  <rect x="1070" y="136.0" width="24" height="24" rx="4" fill="#E6E6E6" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="1134" y="120" width="258" height="56" rx="8" fill="#222222"/>
+  <text x="1263.0" y="153.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Знайти загін</text>
+  <rect x="288" y="200" width="72" height="32" rx="16" fill="#222222"/>
+  <text x="324.0" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Зараз</text>
+  <rect x="368" y="200" width="112" height="32" rx="16" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="424.0" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="middle">Українська</text>
+  <rect x="488" y="200" width="72" height="32" rx="16" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="524.0" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="middle">Голос</text>
+  <rect x="568" y="200" width="96" height="32" rx="16" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="616.0" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="middle">Мій ранг</text>
+  <rect x="672" y="200" width="56" height="32" rx="16" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="700.0" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="middle">18+</text>
+  <rect x="736" y="200" width="144" height="32" rx="16" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="808.0" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#222222" text-anchor="middle">Спокійний темп</text>
+  <text x="288" y="280" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#222222" text-anchor="start">Рекомендовано для тебе</text>
+  <text x="1392" y="279" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#6B6B6B" text-anchor="end">Усі лобі</text>
+  <rect id="card-1" x="288" y="304" width="352" height="144" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="304" y="320" width="40" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="312" y="334" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">CS2</text>
+  <text x="624" y="334" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="end">2 з 5</text>
+  <text x="304" y="365" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Вечірній ранкед</text>
+  <text x="304" y="386" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Gold Nova · укр · голос</text>
+  <circle cx="316" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="332" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="348" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <rect x="496" y="392" width="128" height="40" rx="8" fill="#222222"/>
+  <text x="560.0" y="417.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися</text>
+  <rect x="664" y="304" width="352" height="144" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="680" y="320" width="88" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="688" y="334" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">Minecraft</text>
+  <text x="1000" y="334" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="end">3 з 6</text>
+  <text x="680" y="365" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Будуємо місто</text>
+  <text x="680" y="386" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">казуально · будь-який рівень</text>
+  <circle cx="692" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="708" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="724" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <rect x="872" y="392" width="128" height="40" rx="8" fill="#222222"/>
+  <text x="936.0" y="417.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися</text>
+  <rect x="1040" y="304" width="352" height="144" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="1056" y="320" width="80" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="1064" y="334" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">Valorant</text>
+  <text x="1376" y="334" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="end">4 з 5</text>
+  <text x="1056" y="365" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Шукаємо смока</text>
+  <text x="1056" y="386" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">Diamond+ · сб 18:00</text>
+  <circle cx="1068" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1084" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1100" cy="420" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <rect x="1248" y="392" width="128" height="40" rx="8" fill="#222222"/>
+  <text x="1312.0" y="417.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися</text>
+  <rect x="288" y="472" width="352" height="144" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="304" y="488" width="80" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="312" y="502" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">Deadlock</text>
+  <text x="624" y="502" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="end">2 з 6</text>
+  <text x="304" y="533" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Вчимося разом</text>
+  <text x="304" y="554" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">новачки · укр · голос</text>
+  <circle cx="316" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="332" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="348" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <rect x="496" y="560" width="128" height="40" rx="8" fill="#222222"/>
+  <text x="560.0" y="585.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися</text>
+  <rect x="664" y="472" width="352" height="144" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="680" y="488" width="80" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="688" y="502" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">Terraria</text>
+  <text x="1000" y="502" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="end">1 з 4</text>
+  <text x="680" y="533" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Майстер-режим</text>
+  <text x="680" y="554" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">кооп · вечір</text>
+  <circle cx="692" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="708" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="724" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <rect x="872" y="560" width="128" height="40" rx="8" fill="#222222"/>
+  <text x="936.0" y="585.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися</text>
+  <rect x="1040" y="472" width="352" height="144" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <rect x="1056" y="488" width="136" height="24" rx="12" fill="#E6E6E6"/>
+  <text x="1064" y="502" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" text-anchor="start">Civilization VI</text>
+  <text x="1376" y="502" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6B6B6B" text-anchor="end">3 з 6</text>
+  <text x="1056" y="533" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Партія на вихідних</text>
+  <text x="1056" y="554" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">чіл · англ</text>
+  <circle cx="1068" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1084" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1100" cy="588" r="12.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <rect x="1248" y="560" width="128" height="40" rx="8" fill="#222222"/>
+  <text x="1312.0" y="585.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Приєднатися</text>
+  <text x="288" y="672" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#222222" text-anchor="start">Твої загони</text>
+  <rect x="288" y="696" width="352" height="96" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <circle cx="316" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="332" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="348" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="364" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <text x="304" y="765" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Ранкед-стак</text>
+  <text x="304" y="782" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">4 гравці · CS2</text>
+  <rect x="512" y="728" width="112" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="568" y="751" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#222222" text-anchor="middle">Запросити</text>
+  <rect x="664" y="696" width="352" height="96" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <circle cx="692" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="708" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="724" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="740" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <text x="680" y="765" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">BG3 кампанія</text>
+  <text x="680" y="782" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">3 гравці · сб 18:00</text>
+  <rect x="888" y="728" width="112" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="944" y="751" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#222222" text-anchor="middle">Запросити</text>
+  <rect x="1040" y="696" width="352" height="96" rx="12" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1"/>
+  <circle cx="1068" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1084" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1100" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <circle cx="1116" cy="724" r="16.0" fill="#E6E6E6" stroke="#FFFFFF"/>
+  <text x="1056" y="765" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" text-anchor="start">Нічна Terraria</text>
+  <text x="1056" y="782" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B6B6B" text-anchor="start">4 гравці</text>
+  <rect x="1264" y="728" width="112" height="40" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="1320" y="751" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#222222" text-anchor="middle">Запросити</text>
+</svg>
