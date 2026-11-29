@@ -1,0 +1,42 @@
+// User Flow 1 — знайти лобі і приєднатися зараз (персона: Максим)
+digraph uf1 {
+  graph [fontname="Inter", bgcolor="white", nodesep=0.35, ranksep=0.35, pad=0.3, labelloc=t, fontsize=18];
+  node [fontname="Inter", fontsize=11, penwidth=1.2, margin="0.14,0.06"];
+  edge [fontname="Inter", fontsize=10, color="#6B6485", arrowsize=0.6, fontcolor="#5B5675"];
+  node [shape=box, style="rounded,filled", fillcolor="#F5F3FF", color="#A78BFA"];
+  label="User Flow 1 — «Знайти загін і пограти зараз» (Максим)";
+  start [shape=ellipse, label="Старт:\nдрузі офлайн", fillcolor="#1E1B2E", fontcolor=white, color="#1E1B2E"];
+  home [label="Екран «Пошук»\nрекомендовані лобі"];
+  d_rec [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Є підходяще\nсеред\nрекомендованих?"];
+  filt [label="Фільтри:\nгра · ранг · мова · голос · «зараз»"];
+  res [label="Результати пошуку"];
+  d_res [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Знайдено\nлобі?"];
+  empty [label="Empty state:\n«Зараз немає лобі за фільтрами»\n+ «Створити своє» / «Послабити фільтри»", fillcolor="#FDE8E8", color="#DC2626"];
+  create [label="Створити лобі\n(гра, ранг, слоти)"];
+  wait [label="Очікування гравців\n(push, коли хтось приєднався)"];
+  card [label="Картка лобі:\nучасники, рейтинги, правила"];
+  d_trust [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Склад\nвлаштовує?"];
+  join [label="«Приєднатися»", fillcolor="#6D28D9", fontcolor=white, color="#6D28D9"];
+  d_full [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Місце\nще вільне?"];
+  full [label="Error state:\n«Лобі вже заповнене»\n+ 3 схожі лобі", fillcolor="#FDE8E8", color="#DC2626"];
+  lobby [label="Активне лобі:\nчат + голосовий канал"];
+  end [shape=ellipse, label="Фініш:\nгра почалася", fillcolor="#16A34A", fontcolor=white, color="#16A34A"];
+
+  start -> home -> d_rec;
+  d_rec -> card [label=" так"];
+  d_rec -> filt [label=" ні"];
+  filt -> res -> d_res;
+  d_res -> card [label=" так"];
+  d_res -> empty [label=" ні"];
+  empty -> filt [label=" послабити", style=dashed];
+  empty -> create [label=" створити"];
+  create -> wait -> lobby;
+  card -> d_trust;
+  d_trust -> join [label=" так"];
+  d_trust -> res [label=" ні, назад", style=dashed];
+  join -> d_full;
+  d_full -> lobby [label=" так"];
+  d_full -> full [label=" ні"];
+  full -> card [label=" обрати схоже", style=dashed];
+  lobby -> end;
+}
