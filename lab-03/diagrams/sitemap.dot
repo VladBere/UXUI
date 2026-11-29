@@ -1,0 +1,63 @@
+// Squadly — Sitemap / App Screen Map (ПР3)
+digraph sitemap {
+  graph [rankdir=TB, ordering=out, newrank=true, fontname="Inter", bgcolor="white", nodesep=0.25, ranksep=0.4, pad=0.3, label="Squadly — карта екранів (Sitemap)", labelloc=t, fontsize=22];
+  node  [shape=box, style="rounded,filled", fontname="Inter", fontsize=12, fillcolor="#F5F3FF", color="#C4B5FD", penwidth=1.2, margin="0.15,0.07"];
+  edge  [color="#8B83A8", arrowsize=0.6];
+
+  start [label="Запуск\n(заставка)", fillcolor="#1E1B2E", fontcolor="white", color="#1E1B2E"];
+
+  subgraph cluster_onb { label="0. Онбординг (одноразово)"; style="rounded,dashed"; color="#A78BFA"; fontname="Inter"; fontsize=13;
+    login [label="Вхід\nSteam / Discord / e-mail"];
+    setup1 [label="Мої ігри\nі ранги (імпорт)"];
+    setup2 [label="Мова, голос,\nчас гри"];
+    setup3 [label="Інтереси\nі стиль гри"];
+  }
+  start -> login -> setup1 -> setup2 -> setup3;
+
+  tabs [label="Головна навігація\n(нижня панель вкладок)", fillcolor="#6D28D9", fontcolor="white", color="#6D28D9", fontsize=13];
+  setup3 -> tabs; start -> tabs [style=dashed, label=" уже\n увійшов", fontsize=10, fontname="Inter"];
+
+  subgraph cluster_t1 { label="1. Пошук"; style="rounded,filled"; fillcolor="#FAF9FF"; color="#DDD6FE"; fontname="Inter"; fontsize=13;
+    s_home [label="Пошук загону\n(рекомендовані лобі)", fillcolor="#EDE7FE"];
+    s_filter [label="Фільтри\n(гра, ранг, мова, голос, час, вік)"];
+    s_results [label="Результати\n(список лобі)"];
+    s_lobbycard [label="Картка лобі\n(учасники, правила)"];
+    s_create [label="Створити лобі /\nоголошення"];
+  }
+  subgraph cluster_t2 { label="2. Сесії"; style="rounded,filled"; fillcolor="#FAF9FF"; color="#DDD6FE"; fontname="Inter"; fontsize=13;
+    l_active [label="Активне лобі\n(учасники, чат, голос)", fillcolor="#EDE7FE"];
+    l_calendar [label="Заплановані сесії\n(календар)"];
+    l_history [label="Історія ігор"];
+    l_rate [label="Оцінка після гри"];
+  }
+  subgraph cluster_t3 { label="3. Загони"; style="rounded,filled"; fillcolor="#FAF9FF"; color="#DDD6FE"; fontname="Inter"; fontsize=13;
+    q_list [label="Мої загони", fillcolor="#EDE7FE"];
+    q_detail [label="Загін\n(склад, наступна гра)"];
+    q_invite [label="Запросити\nзагін у гру"];
+  }
+  subgraph cluster_t4 { label="4. Чати"; style="rounded,filled"; fillcolor="#FAF9FF"; color="#DDD6FE"; fontname="Inter"; fontsize=13;
+    c_list [label="Список діалогів", fillcolor="#EDE7FE"];
+    c_dialog [label="Діалог"];
+  }
+  subgraph cluster_t5 { label="5. Профіль"; style="rounded,filled"; fillcolor="#FAF9FF"; color="#DDD6FE"; fontname="Inter"; fontsize=13;
+    p_me [label="Мій профіль\n(рейтинг, ігри)", fillcolor="#EDE7FE"];
+    p_edit [label="Редагувати профіль"];
+    p_settings [label="Налаштування\n(сповіщення, тема, приватність)"];
+    p_safety [label="Безпека\n(чорний список, скарги)"];
+    p_about [label="Про застосунок"];
+  }
+
+  tabs -> s_home; tabs -> l_active; tabs -> q_list; tabs -> c_list; tabs -> p_me;
+  {rank=same; s_home; l_active; q_list; c_list; p_me;}
+  s_home -> s_filter -> s_results -> s_lobbycard; s_filter -> s_create [style=invis]; s_home -> s_create;
+  l_active -> l_rate; l_active -> l_calendar; l_active -> l_history;
+  q_list -> q_detail -> q_invite;
+  c_list -> c_dialog;
+  p_me -> p_edit; p_me -> p_settings; p_me -> p_safety; p_me -> p_about;
+
+  // глобальні екрани
+  player [label="Картка гравця\n(рейтинг, відгуки, «Поскаржитися»)", fillcolor="#E0F7FB", color="#22D3EE"];
+  notif  [label="Сповіщення", fillcolor="#E0F7FB", color="#22D3EE"];
+  {s_lobbycard l_active q_detail c_dialog} -> player [style=dotted, color="#22D3EE"];
+  tabs -> notif [style=dotted, color="#22D3EE"];
+}
