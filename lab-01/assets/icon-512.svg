@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>Squadly — іконка застосунку 512×512</title><rect width="512" height="512" rx="112" fill="#6D28D9"/>
+<g transform="translate(64 72) scale(0.75)"><path d="M136 56 H376 A96 96 0 0 1 472 152 V296 A96 96 0 0 1 376 392 H220 L118 466 A8 8 0 0 1 106 458 L118 392 H136 A96 96 0 0 1 40 296 V152 A96 96 0 0 1 136 56 Z" fill="#FFFFFF"/>
+<rect x="104" y="202" width="140" height="44" rx="12" fill="#6D28D9"/><rect x="152" y="154" width="44" height="140" rx="12" fill="#6D28D9"/>
+<circle cx="338" cy="186" r="30" fill="#0891B2"/><circle cx="398" cy="246" r="30" fill="#6D28D9"/><circle cx="338" cy="306" r="30" fill="#6D28D9"/></g></svg>
