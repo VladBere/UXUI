@@ -1,0 +1,27 @@
+// User Flow 3 — після гри: оцінити, зберегти загін або поскаржитися
+digraph uf3 {
+  graph [fontname="Inter", bgcolor="white", nodesep=0.35, ranksep=0.35, pad=0.3, labelloc=t, fontsize=18];
+  node [fontname="Inter", fontsize=11, penwidth=1.2, margin="0.14,0.06"];
+  edge [fontname="Inter", fontsize=10, color="#6B6485", arrowsize=0.6, fontcolor="#5B5675"];
+  node [shape=box, style="rounded,filled", fillcolor="#F5F3FF", color="#A78BFA"];
+  label="User Flow 3 — «Після гри: оцінити і зберегти загін» (Максим)";
+  start [shape=ellipse, label="Старт:\nгравець виходить з лобі", fillcolor="#1E1B2E", fontcolor=white, color="#1E1B2E"];
+  rate [label="Екран «Як пройшла гра?»\nсписок учасників"];
+  d_each [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Оцінка\nгравця"];
+  like [label="👍 «Грав би ще»\n(+ до рейтингу)"];
+  neutral [label="Пропустити"];
+  bad [label="👎 + причина\n(токсичність · вийшов · спам)"];
+  d_report [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Серйозне\nпорушення?"];
+  report [label="Скарга + автоматичне\nблокування гравця", fillcolor="#FDE8E8", color="#DC2626"];
+  d_save [shape=diamond, style=filled, fillcolor="#FFF7E6", color="#D97706", label="Є ≥ 2 гравці\nз 👍?"];
+  save [label="Пропозиція\n«Зберегти загін?»", fillcolor="#6D28D9", fontcolor=white, color="#6D28D9"];
+  squad [label="Загін у вкладці «Загони»\n+ «Запросити на завтра»"];
+  end [shape=ellipse, label="Фініш", fillcolor="#16A34A", fontcolor=white, color="#16A34A"];
+
+  start -> rate -> d_each;
+  d_each -> like [label=" добре"]; d_each -> neutral [label=" не знаю"]; d_each -> bad [label=" погано"];
+  bad -> d_report; d_report -> report [label=" так"]; d_report -> d_save [label=" ні"];
+  like -> d_save; neutral -> d_save; report -> d_save;
+  d_save -> save [label=" так"]; d_save -> end [label=" ні"];
+  save -> squad -> end;
+}
