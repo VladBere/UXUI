@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Squadly — перевірка компонента «Картка лобі» на i18n та RTL</title>
+<style>
+  /* Картка лобі відтворює налаштування Auto Layout з Figma:
+     card — vertical, padding 16, gap 8, width = Fill;
+     header-row — horizontal, space-between; title — Fill, перенос рядків;
+     button — Hug, min-width 112, max 2 рядки тексту */
+  :root { --violet:#6D28D9; --ink:#1E1B2E; --muted:#4A4458; --line:#CBC4D9; --cont:#E0F7FB; --onc:#0E4A57; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:24px; background:#ECE9F7; font-family:Inter, "Noto Sans Arabic", "DejaVu Sans", Arial, sans-serif; color:var(--ink); }
+  h1 { font-size:20px; margin:0 0 16px; }
+  .grid { display:grid; grid-template-columns:repeat(3, 360px); gap:24px; align-items:start; }
+  .col h2 { font-size:14px; margin:0 0 8px; color:var(--violet); }
+  .card { width:100%; background:#F7F3FC; border:1px solid var(--line); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:8px; }
+  .row { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .tag { background:var(--ink); color:#22D3EE; font-size:12px; font-weight:700; padding:4px 10px; border-radius:6px; white-space:nowrap; }
+  .match { background:var(--cont); color:var(--onc); font-size:11px; font-weight:700; padding:4px 10px; border-radius:12px; white-space:nowrap; }
+  .title { font-size:17px; font-weight:700; overflow-wrap:anywhere; }
+  .meta { font-size:13px; color:var(--muted); overflow-wrap:anywhere; }
+  .foot { display:flex; align-items:center; gap:8px; margin-top:4px; }
+  .slots { flex:1; font-size:12px; font-weight:600; color:var(--muted); min-width:0; }
+  .btn { flex:none; min-width:112px; max-width:60%; background:var(--violet); color:#fff; border:0; border-radius:20px; padding:10px 20px; font:600 14px/1.25 inherit;
+         display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; text-align:center; }
+  .bad .title, .bad .meta { white-space:nowrap; overflow:hidden; text-overflow:clip; }
+  .bad .btn { white-space:nowrap; max-width:none; }
+  .note { font-size:12px; color:var(--muted); margin-top:8px; line-height:1.4; }
+  .ok { color:#1B6E3A; font-weight:700; } .err { color:#B3261E; font-weight:700; }
+</style>
+</head>
+<body>
+<h1>Компонент «Картка лобі»: перевірка довжини тексту та RTL</h1>
+<div class="grid" id="grid">
+
+  <div class="col"><h2>1. Українська (базова)</h2>
+    <div class="card"><div class="row"><span class="tag">CS2</span><span class="match">96% збіг</span></div>
+      <div class="title">Вечірній ранкед</div><div class="meta">Gold Nova · укр · голос · старт зараз</div>
+      <div class="foot"><span class="slots">2 з 5</span><button class="btn">Приєднатися</button></div></div>
+    <p class="note"><span class="ok">OK</span> — еталонна довжина.</p></div>
+
+  <div class="col"><h2>2. Німецька (+35–40 % довжини)</h2>
+    <div class="card"><div class="row"><span class="tag">CS2</span><span class="match">96 % Übereinstimmung</span></div>
+      <div class="title">Abendliche Ranglistenspiele mit Sprachchat</div><div class="meta">Gold Nova · Ukrainisch · Sprachchat · Start sofort</div>
+      <div class="foot"><span class="slots">2 von 5 Plätzen</span><button class="btn">Der Lobby beitreten</button></div></div>
+    <p class="note"><span class="ok">OK</span> — заголовок переноситься (Fill + wrap), кнопка Hug розширюється під довший текст (до 60 % ширини, далі — перенос у 2 рядки).</p></div>
+
+  <div class="col"><h2>3. Арабська (RTL)</h2>
+    <div class="card" dir="rtl" lang="ar"><div class="row"><span class="tag">CS2</span><span class="match">٪96 تطابق</span></div>
+      <div class="title">مباريات مصنفة مسائية</div><div class="meta">جولد نوفا · الأوكرانية · دردشة صوتية · البدء الآن</div>
+      <div class="foot"><span class="slots">2 من 5</span><button class="btn">انضم إلى الردهة</button></div></div>
+    <p class="note"><span class="ok">OK</span> — завдяки логічним напрямкам (flex, gap, без left/right) усі блоки дзеркаляться: тег праворуч, кнопка ліворуч.</p></div>
+
+  <div class="col"><h2>4. Довгий нікнейм / назва (стрес-тест)</h2>
+    <div class="card"><div class="row"><span class="tag">Civilization VI</span><span class="match">72% збіг</span></div>
+      <div class="title">ДужеДовгаНазваЛобіБезПробілівЯкуВвівКористувач_xXx_2026</div><div class="meta">будь-який рівень · англ · текстовий чат · неділя 21:30</div>
+      <div class="foot"><span class="slots">3 з 6</span><button class="btn">Приєднатися</button></div></div>
+    <p class="note"><span class="ok">OK</span> — перенос у будь-якому місці (overflow-wrap) не дає слову вилізти за межі картки.</p></div>
+
+  <div class="col bad"><h2>5. Помилка: Fixed замість Fill / Hug</h2>
+    <div class="card"><div class="row"><span class="tag">CS2</span><span class="match">96 % Übereinstimmung</span></div>
+      <div class="title">Abendliche Ranglistenspiele mit Sprachchat</div><div class="meta">Gold Nova · Ukrainisch · Sprachchat · Start sofort</div>
+      <div class="foot"><span class="slots">2 von 5 Plätzen</span><button class="btn">Der Lobby beitreten</button></div></div>
+    <p class="note"><span class="err">Проблема</span> — текст з фіксованою шириною без переносу обрізається, кнопка виштовхує лічильник місць. Саме так виглядала перша версія до налаштування Fill / Hug.</p></div>
+
+  <div class="col"><h2>6. Вузький контейнер (320 px)</h2>
+    <div class="card" style="width:320px"><div class="row"><span class="tag">Terraria</span><span class="match">88% збіг</span></div>
+      <div class="title">Майстер-режим з нуля</div><div class="meta">кооп · чіл · сьогодні 20:00</div>
+      <div class="foot"><span class="slots">1 з 4</span><button class="btn">Приєднатися</button></div></div>
+    <p class="note"><span class="ok">OK</span> — картка Fill стискається разом з батьківським контейнером, кнопка зберігає мінімальну ширину 112 px.</p></div>
+</div>
+</body>
+</html>
