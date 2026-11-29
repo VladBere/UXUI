@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squadly — знайди команду для гри</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ЕКРАН-ЗАСТАВКА -->
+  <section id="splash" class="splash" aria-label="Завантаження Squadly">
+    <img class="splash__logo theme-light-only" src="assets/logo-full.svg" alt="Squadly" width="420">
+    <img class="splash__logo theme-dark-only" src="assets/logo-full-dark.svg" alt="Squadly" width="420">
+    <p class="splash__tagline">Знайди свій загін</p>
+    <div class="splash__bar" role="progressbar" aria-label="Завантаження" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <span id="splash-progress"></span>
+    </div>
+    <p class="splash__version">версія <span class="app-version"></span></p>
+  </section>
+
+  <!-- ГОЛОВНИЙ ЕКРАН -->
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <img class="topbar__logo theme-light-only" src="assets/logo-full.svg" alt="Squadly" height="36">
+      <img class="topbar__logo theme-dark-only" src="assets/logo-full-dark.svg" alt="Squadly" height="36">
+      <nav class="topbar__nav" aria-label="Головна навігація">
+        <a href="#" class="is-active">Пошук</a>
+        <a href="#">Лобі</a>
+        <a href="#">Друзі</a>
+      </nav>
+      <div class="topbar__actions">
+        <button id="theme-toggle" class="btn btn--ghost" type="button" aria-label="Перемкнути тему">🌙</button>
+        <button id="about-open" class="btn btn--ghost" type="button">Про застосунок</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <h1>Знайди однодумців, щоб пограти разом</h1>
+        <p>Обери гру, свій рівень і час — Squadly підбере гравців, з якими комфортно.</p>
+        <form class="search" onsubmit="return false">
+          <label class="sr-only" for="game">Гра</label>
+          <input id="game" type="text" placeholder="Яка гра? Напр. CS2, Valorant, Minecraft">
+          <button class="btn btn--primary" type="submit">Знайти загін</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="lobbies-title">
+        <h2 id="lobbies-title">Відкриті лобі зараз</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card__game">CS2</div>
+            <h3>Вечірній ранкед, 2 з 5</h3>
+            <p>Gold Nova · голос · українська</p>
+            <button class="btn btn--primary btn--sm" type="button">Приєднатися</button>
+          </article>
+          <article class="card">
+            <div class="card__game">Minecraft</div>
+            <h3>Будуємо місто на виживанні</h3>
+            <p>Казуально · 3 з 6 · будь-який рівень</p>
+            <button class="btn btn--primary btn--sm" type="button">Приєднатися</button>
+          </article>
+          <article class="card">
+            <div class="card__game">Valorant</div>
+            <h3>Шукаємо смока на турнір</h3>
+            <p>Diamond+ · 4 з 5 · субота 18:00</p>
+            <button class="btn btn--primary btn--sm" type="button">Приєднатися</button>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ЕКРАН «ПРО ЗАСТОСУНОК» -->
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <img class="about__icon" src="assets/icon-512.svg" alt="Іконка Squadly" width="96" height="96">
+    <h2 id="about-title">Squadly</h2>
+    <p class="about__desc">Застосунок для пошуку однодумців, щоб грати разом: підбір загону за грою, рівнем, часом і мовою спілкування.</p>
+    <dl class="about__meta">
+      <dt>Версія</dt><dd class="app-version"></dd>
+      <dt>Автор</dt><dd>Владислав Береза, гр. 621п</dd>
+      <dt>Рік</dt><dd>2026</dd>
+      <dt>Технології</dt><dd>HTML5 · CSS3 · JavaScript (ES2020)</dd>
+      <dt>Організація</dt><dd>Національний аерокосмічний університет «ХАІ», каф. 603</dd>
+    </dl>
+    <button id="about-close" class="btn btn--primary" type="button">Закрити</button>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
